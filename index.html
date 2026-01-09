@@ -1,0 +1,1450 @@
+<!DOCTYPE HTML>
+<html lang="en-US">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="x-ua-compatible" content="ie=edge">
+    <title>Home - MySQL Performance Expert</title>
+    <meta name="description" content="">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="icon" type="image/png" sizes="56x56" href="assets/images/fav-icon/icon.png">
+    <link rel="stylesheet" href="assets/css/bootstrap.min.css" type="text/css" media="all">
+    <link rel="stylesheet" href="assets/css/all.min.css" type="text/css" media="all">
+    <link rel="stylesheet" href="assets/css/theme-default.css" type="text/css" media="all">
+    <link rel="stylesheet" href="assets/css/bootstrap-icons.css" type="text/css" media="all">
+    <!-- <link rel="stylesheet" href="assets/css/style.css" type="text/css" media="all"> -->
+    <!-- <link rel="stylesheet" href="assets/css/responsive.css" type="text/css" media="all"> -->
+    <!-- <link rel="stylesheet" href="assets/css/coustom-animation.css" type="text/css" media="all"> -->
+    <!-- <script src="assets/js/vendor/modernizr-3.5.0.min.js"></script> -->
+</head>
+
+<style>
+    html{
+        scroll-behavior: smooth;
+    }
+    /*---=====================================================
+   <!-- List Style Circle -->
+=========================================================---*/
+    .list-style-circle {
+        list-style-type: none;
+        padding-left: 0;
+    }
+
+    .list-style-circle li {
+        position: relative;
+        padding-left: 25px;
+        margin-bottom: 10px;
+        font-size: 16px;
+        line-height: 1.25;
+        color: #333;
+    }
+
+    .list-style-circle li:before {
+        content: '';
+        position: absolute;
+        left: 0;
+        top: 7px;
+        width: 8px;
+        height: 8px;
+        background-color: #0c5adb;
+        border-radius: 50%;
+    }
+
+    /*---=====================================================
+   <!--Toptech hero Area Home Two All Css-->
+=========================================================---*/
+    .style-two.hero-area {
+        background-image: url(assets/images/home-2/hero-bg.png);
+        background-repeat: no-repeat;
+        background-size: cover;
+        padding: 70px 0;
+    }
+
+    .style-two .hero-content h4 {
+        margin: 0 0 3px;
+        font-size: 19px;
+        line-height: 45px;
+        text-transform: uppercase;
+        color: #ffffff;
+        font-weight: 500;
+        font-family: "Rajdhani";
+    }
+
+    .hero_heading {
+        font-size: 70px;
+        text-transform: uppercase;
+        line-height: 74px;
+        font-weight: 700;
+        font-family: "Rajdhani";
+    }
+
+    .style-two .hero-content p {
+        color: white;
+        width: 72%;
+        font-size: 18px;
+        margin: 11px 0 0;
+    }
+
+    .button {
+        padding: 15px 37px 15px 42px;
+        font-weight: 500;
+        color: #fff;
+        background: #0c5adb;
+        border: 1px solid #0c5adb;
+        display: inline-block;
+        border-radius: 5px;
+        border: 1px solid #0c5adb;
+        position: relative;
+        z-index: 1;
+        font-size: 16px;
+        font-family: 'Nunito', sans-serif;
+        margin-right: 17px;
+        transition: 0.5s;
+    }
+
+    .button:hover {
+        color: #0c5adb;
+    }
+
+    .button:before {
+        position: absolute;
+        content: "";
+        width: 0;
+        height: 100%;
+        right: 0;
+        top: 0;
+        background: #fff;
+        z-index: -1;
+        border-radius: 5px;
+        transition: 0.5s;
+    }
+
+    .button:hover:before {
+        width: 100%;
+        left: 0;
+    }
+
+    .style-two .button i {
+        color: #fff;
+        display: inline-block;
+        padding-left: 11px;
+        position: relative;
+        top: 1px;
+        transition: 0.5s;
+    }
+
+    .button:hover i {
+        color: #0c5adb;
+    }
+
+
+
+
+    /*---=====================================================
+   <!--Toptech Header Area Css Style One-->
+=========================================================---*/
+    .header-area {
+        margin-bottom: -106px;
+    }
+
+    .header-menu {
+        text-align: right;
+    }
+
+    .header-menu ul {
+        display: inline-block;
+    }
+
+    .header-menu ul li {
+        display: inline-block;
+        margin-right: 35px;
+    }
+
+    .header-menu ul li a {
+        display: inline-block;
+        font-weight: 600;
+        font-size: 17px;
+        padding: 40px 0;
+        text-transform: capitalize;
+        color: #fff;
+        transition: 0.5s;
+    }
+
+    .header-menu ul li a:hover {
+        color: #0c5adb;
+    }
+
+    .header-button {
+        display: inline-block;
+    }
+
+    .header-button a {
+        padding: 14px 34px;
+        color: #fff;
+        background: #0c5adb;
+        border: 1px solid #0c5adb;
+        border-radius: 4px;
+        display: inline-block;
+        position: relative;
+        z-index: 1;
+        transition: .5s;
+        text-transform: capitalize;
+        font-weight: 600;
+    }
+
+    .header-button a:hover {
+        color: #0c5adb;
+        background: #fff;
+    }
+
+    .header-menu ul li i {
+        font-size: 12px;
+        color: #fff;
+        position: relative;
+        left: 6px;
+        top: -1px;
+        transition: 0.5s;
+    }
+
+
+    .header-menu ul li a:hover i {
+        color: #0c5adb;
+    }
+
+    .header-search-icon i {
+        display: inline-block;
+        color: #ffff;
+        transition: 0.5s;
+    }
+
+    .header-search-icon i:hover {
+        color: #0c5adb;
+    }
+
+    /*sub-menu*/
+    .header-menu ul li.menu-item-has-children {
+        position: relative;
+    }
+
+    .header-menu ul li .sub-menu {
+        position: absolute;
+        width: 200px;
+        display: block;
+        text-align: left;
+        background: #fff;
+        opacity: 0;
+        visibility: hidden;
+        transition: 0.5s;
+        top: 150%;
+        z-index: 2;
+        box-shadow: 0px 1px 3px rgba(0, 0, 0, 0.3);
+        border-top: 5px solid #0c5adb;
+        border-radius: 3px 3px 0 0;
+    }
+
+    .header-menu ul li:hover .sub-menu {
+        opacity: 1;
+        top: 100%;
+        visibility: visible;
+    }
+
+    .header-menu ul li .sub-menu li a {
+        display: block;
+        padding: 8px 19px !important;
+        color: #1e1e1e;
+        width: 200px;
+        text-transform: capitalize;
+        font-size: 16px;
+        font-weight: 600;
+        transition: 0.5s;
+        position: relative;
+        z-index: 1;
+    }
+
+    .header-menu ul li .sub-menu li a:hover {
+        color: #fff !important;
+    }
+
+    .header-menu ul li .sub-menu li a:before {
+        position: absolute;
+        content: "";
+        width: 100%;
+        height: 0;
+        left: 0;
+        bottom: 0;
+        background: #0c5adb;
+        z-index: -1;
+        transition: 0.5s;
+    }
+
+    .header-menu ul li .sub-menu li a:hover:before {
+        height: 100%;
+        top: 0;
+    }
+
+
+    .sticky {
+        left: 0;
+        margin: auto;
+        position: fixed !important;
+        top: 0;
+        width: 100%;
+        -webkit-box-shadow: 0 2px 5px -2px rgba(0, 0, 0, 0.1);
+        box-shadow: 0 2px 5px -2px rgba(0, 0, 0, 0.1);
+        background: #041424 !important;
+        transition: 0.5s;
+        z-index: 999 !important;
+        -webkit-animation: 300ms running fadeInDown;
+        animation: 500ms running fadeInUp;
+        animation-name: slideInDown;
+    }
+
+
+
+    /*---=====================================================
+   <!--Toptech Home Two All Css-->
+=========================================================---*/
+
+    /*Toptech Top header Area Css Style two*/
+
+    .top-header-area {
+        background: #00194c;
+        padding: 12px 0;
+        position: relative;
+        z-index: 1;
+    }
+
+    .top-header-area:before {
+        position: absolute;
+        content: "";
+        width: 53%;
+        height: 100%;
+        left: -11px;
+        top: 0;
+        background: #0C59DB;
+        z-index: -1;
+        transform: skew(23deg);
+    }
+
+
+    .header-info ul li {
+        display: inline-block;
+        color: #fff;
+        font-size: 15px;
+        margin-right: 14px;
+    }
+
+    .header-info ul li i {
+        display: inline-block;
+        color: #fff;
+        font-size: 15px;
+        margin-right: 8px;
+        position: relative;
+        top: 2px;
+    }
+
+    .top-header-social-icon {
+        text-align: right;
+    }
+
+    .top-header-social-icon ul li {
+        display: inline-block;
+        color: #fff;
+    }
+
+    .top-header-social-icon ul li.time-line {
+        margin-right: 32px;
+    }
+
+    .top-header-social-icon ul li.time-line i {
+        margin-right: 10px;
+        display: inline-block;
+    }
+
+    .top-header-social-icon ul li i {
+        color: #fff;
+        display: inline-block;
+        font-size: 14px;
+        margin-left: 16px;
+        transition: 0.5s;
+    }
+
+    .top-header-social-icon ul li i:hover {
+        color: #0c5adb;
+    }
+
+
+    /*Toptech header Are Style two*/
+
+    .header-area.style-two {
+        margin-bottom: 0;
+    }
+
+    .header-search-icon {
+        display: inline-block;
+        margin-right: 34px;
+    }
+
+    .style-two .header-search-icon i {
+        display: inline-block;
+        color: #686868;
+        transition: 0.5s;
+    }
+
+    .style-two .header-search-icon i:hover {
+        color: #0c5adb;
+    }
+
+    .style-two .header-menu ul li a {
+        font-weight: 600;
+        font-size: 16px;
+        text-transform: capitalize;
+        color: #000048;
+        font-family: 'Nunito';
+        transition: 0.5s;
+    }
+
+    .style-two .header-menu ul li a:hover {
+        color: #0c5adb;
+    }
+
+    .style-two .header-button a {
+        padding: 11px 28px;
+        color: #fff;
+        background: #0c5adb;
+        border: 1px solid #0c5adb;
+        border-radius: 4px;
+        display: inline-block;
+        position: relative;
+        z-index: 1;
+        transition: .5s;
+        text-transform: capitalize;
+        font-weight: 600;
+        font-family: "Nunito", ui-sans-serif;
+        transition: 0.5s;
+    }
+
+    .style-two .header-button a:hover {
+        color: #0c5adb;
+        background: #fff;
+    }
+
+    .style-two .header-menu ul li i {
+        color: #000048;
+    }
+
+    .style-two.sticky {
+        left: 0;
+        margin: auto;
+        position: fixed !important;
+        top: 0;
+        width: 100%;
+        -webkit-box-shadow: 0 2px 5px -2px rgba(0, 0, 0, 0.1);
+        box-shadow: 0 2px 5px -2px rgba(0, 0, 0, 0.1);
+        background: #fff !important;
+        transition: 0.5s;
+        z-index: 999 !important;
+        -webkit-animation: 300ms running fadeInDown;
+        animation: 500ms running fadeInUp;
+        animation-name: slideInDown;
+    }
+
+    /*---=====================================================
+   <!-- Hamburger Menu Styles -->
+=========================================================---*/
+
+    /* Hamburger Icon */
+    .hamburger-menu {
+        display: none;
+        cursor: pointer;
+        background: transparent;
+        border: none;
+        padding: 0;
+        width: 30px;
+        height: 30px;
+        position: absolute;
+        right: 15px;
+        top: 50%;
+        transform: translateY(-50%);
+        z-index: 1000;
+    }
+
+    .hamburger-menu span {
+        display: block;
+        width: 100%;
+        height: 2px;
+        background-color: #000048;
+        border-radius: 2px;
+        transition: all 0.3s ease;
+        position: relative;
+    }
+
+    .hamburger-menu span:before,
+    .hamburger-menu span:after {
+        content: '';
+        position: absolute;
+        width: 100%;
+        height: 2px;
+        background-color: #000048;
+        border-radius: 2px;
+        transition: all 0.3s ease;
+    }
+
+    .hamburger-menu span:before {
+        left: 0;
+        top: -8px;
+    }
+
+    .hamburger-menu span:after {
+        left: 0;
+        bottom: -8px;
+    }
+
+    /* Hamburger Menu Open State */
+    .hamburger-menu.open span {
+        background-color: transparent;
+    }
+
+    .hamburger-menu.open span:before {
+        top: 0;
+        transform: rotate(45deg);
+    }
+
+    .hamburger-menu.open span:after {
+        bottom: 0;
+        transform: rotate(-45deg);
+    }
+
+    /* Mobile Overlay */
+    .mobile-overlay {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background-color: rgba(0, 0, 0, 0.7);
+        z-index: 999;
+        opacity: 0;
+        visibility: hidden;
+        transition: all 0.3s ease;
+    }
+
+    .mobile-overlay.active {
+        opacity: 1;
+        visibility: visible;
+    }
+
+    /* Mobile Sidebar */
+    .mobile-sidebar {
+        position: fixed;
+        top: 0;
+        right: -300px;
+        width: 280px;
+        height: 100%;
+        background-color: #fff;
+        z-index: 1000;
+        transition: right 0.3s ease;
+        overflow-y: auto;
+        box-shadow: -5px 0 15px rgba(0, 0, 0, 0.1);
+    }
+
+    .mobile-sidebar.open {
+        right: 0;
+    }
+
+    /* Mobile Menu */
+    .mobile-menu {
+        padding: 0px 20px 30px;
+    }
+
+    .mobile-menu ul {
+        list-style: none;
+        padding: 0;
+        margin: 0;
+    }
+
+    .mobile-menu ul li {
+        margin-bottom: 0;
+        border-bottom: 1px solid #f0f0f0;
+    }
+
+    .mobile-menu ul li:last-child {
+        border-bottom: none;
+    }
+
+    .mobile-menu ul li a {
+        display: block;
+        padding: 15px 0;
+        font-weight: 600;
+        font-size: 16px;
+        color: #000048;
+        text-decoration: none;
+        transition: color 0.3s ease;
+    }
+
+    .mobile-menu ul li a:hover {
+        color: #0c5adb;
+    }
+
+    .mobile-menu .header-button {
+        margin-top: 20px;
+    }
+
+    .mobile-menu .header-button a {
+        width: 100%;
+        text-align: center;
+        padding: 12px 20px;
+    }
+
+    /* Close Button */
+    .mobile-close-btn {
+        position: absolute;
+        top: 20px;
+        right: 20px;
+        background: transparent;
+        border: none;
+        font-size: 24px;
+        color: #000048;
+        cursor: pointer;
+        width: 30px;
+        height: 30px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        z-index: 1001;
+    }
+
+    /* Mobile Logo */
+    .mobile-logo {
+        padding: 20px;
+        border-bottom: 1px solid #f0f0f0;
+        text-align: center;
+        display: flex;
+    }
+
+    .mobile-logo img {
+        max-height: 40px;
+    }
+
+
+    .section_heading {
+        font-size: 50px;
+        text-transform: uppercase;
+        line-height: 50px;
+        font-weight: 700;
+        font-family: "Rajdhani";
+    }
+
+
+
+    /*---=====================================================
+   <!--Toptech About Area Home two Css-->
+=========================================================---*/
+    .style-two.about-area {
+        background: #F3F7FD;
+        padding: 50px 0;
+    }
+
+
+    .style-two .about-left {
+        position: relative;
+    }
+
+
+
+
+
+
+    .style-two .about-right {
+        position: relative;
+    }
+
+    .style-two .single-about-icon-box {
+        display: flex;
+        align-items: center;
+        gap: 22px;
+        margin-bottom: 29px;
+    }
+
+    .style-two .about-icon {
+        line-height: 66px;
+        text-align: center;
+        width: 80px;
+        height: 66px;
+        border-radius: 10px;
+        transition: 0.5s;
+        filter: drop-shadow(0px 10px 10px rgba(207, 218, 235, 0.2));
+        background-color: #ffff;
+    }
+
+    .style-two .about-icon-box-content h4 {
+        margin: 0;
+        font-size: 22px;
+        font-weight: 600;
+    }
+
+
+
+
+    /*---=====================================================
+   <!--Toptech Feature Area Home Threee Css-->
+=========================================================---*/
+    .style-three.background-images-area {
+        background: url(../images/about-inner/about-images-bg.png);
+        background-repeat: no-repeat;
+        background-size: cover;
+        background-position: center center;
+        padding: 2px 0 255px !important;
+        position: relative;
+    }
+
+    /*---=====================================================
+   <!--Toptech Feature area Home Two Css-->
+=========================================================---*/
+
+    .style-two.feature-area {
+        padding: 22px 0 0;
+    }
+
+
+    .style-two .single-feature-box {
+        text-align: center;
+        filter: drop-shadow(0px 10px 10px rgba(207, 218, 235, 0.2));
+        background: #fff;
+        padding: 56px 20px 33px;
+        border-radius: 10px;
+        position: relative;
+        z-index: 1;
+        margin-bottom: 50px;
+    }
+
+    .style-two .single-feature-box:before {
+        position: absolute;
+        content: "";
+        width: 100%;
+        height: 0;
+        left: 0;
+        bottom: 0;
+        background: url(assets/images/home-2/feature-box-shape.png);
+        background-repeat: no-repeat;
+        background-position: center;
+        background-size: cover;
+        border-radius: 10px;
+        z-index: -1;
+        transition: 0.5s;
+    }
+
+    .style-two .single-feature-box:hover:before {
+        height: 100%;
+    }
+
+    .style-two .feature-icon {
+        position: relative;
+        z-index: 1;
+    }
+
+    .style-two .feature-icon:before {
+        position: absolute;
+        content: "";
+        width: 100%;
+        height: 201%;
+        left: 0;
+        right: 0;
+        top: -19px;
+        background: url(assets/images/home-2/feature-shape-1.png);
+        background-repeat: no-repeat;
+        background-position: center;
+        transition: 0.5s;
+        z-index: -1;
+    }
+
+    .style-two.feature-area .single-feature-box:hover .feature-icon:before {
+        background: url(assets/images/home-2/feature-shape-2.png);
+        background-repeat: no-repeat;
+        background-position: center;
+    }
+
+    .style-two .feature-content h4 {
+        transition: .5s;
+        padding: 35px 0 13px 0;
+        font-size: 26px;
+        color: #041424;
+        font-weight: 700;
+        font-family: "Rajdhani";
+        text-align: center;
+    }
+
+    .style-two .single-feature-box:hover .feature-content h4 {
+        color: #fff;
+    }
+
+    .style-two .feature-content p {
+        margin: 0 0 20px;
+        transition: 0.5s;
+    }
+
+    .style-two .single-feature-box:hover .feature-content p {
+        color: #fff;
+    }
+
+    .style-two .feature-content a {
+        padding: 0 0 0 12px;
+        color: white;
+        display: inline-block;
+        margin-top: 0;
+        position: relative;
+        z-index: 1;
+        transition: .5s;
+        font-size: 16px;
+        font-weight: 400;
+    }
+
+    .style-two .single-feature-box:hover .feature-content a {
+        color: #fff;
+    }
+
+    .style-two .feature-content a:after {
+        position: absolute;
+        content: "";
+        z-index: 1;
+        top: 12px;
+        left: 35px;
+        width: 30px;
+        height: 2px;
+        background: #0b59db !important;
+        transition: .5s;
+    }
+
+    .style-two .single-feature-box:hover .feature-content a:after {
+        left: -24px;
+        background: #fff !important;
+    }
+
+
+
+    /*---=====================================================
+   <!--Toptech Video Area Css Home Two-->
+=========================================================---*/
+    .style-two.video-area {
+        background: url(assets/images/home-2/video-bg.jpg);
+        background-repeat: no-repeat;
+        background-size: cover;
+    }
+
+    .style-two.video-area .section-title h1 {
+        color: #fff;
+    }
+
+    .style-two.video-area .section-title h4 {
+        color: #0c5adb;
+    }
+
+    .style-two .video-button {
+        text-align: center;
+    }
+
+    .style-two .video-button i {
+        display: inline-block;
+        background: #0B59D7;
+        color: #fff;
+        width: 70px;
+        height: 70px;
+        text-align: center;
+        line-height: 72px;
+        font-size: 35px;
+        border-radius: 50%;
+        -webkit-animation: ripple-white 1s linear infinite;
+        animation: ripple-blue 1s linear infinite;
+        -webkit-transition: 0.5s;
+    }
+
+
+    @keyframes ripple-blue {
+        0% {
+            -webkit-box-shadow: 0 0 0 0 rgba(255, 255, 255, 0.3),
+                0 0 0 10px rgba(255, 255, 255, 0.3), 0 0 0 20px rgba(255, 255, 255, 0.3);
+            box-shadow: 0 0 0 0 rgba(255, 255, 255, 0.3),
+                0 0 0 10px rgba(255, 255, 255, 0.3), 0 0 0 20px rgba(255, 255, 255, 0.3);
+        }
+
+        100% {
+            -webkit-box-shadow: 0 0 0 10px rgba(255, 255, 255, 0.3),
+                0 0 0 20px rgba(255, 255, 255, 0.3), 0 0 0 30px rgba(255, 255, 255, 0);
+            box-shadow: 0 0 0 10px rgba(255, 255, 255, 0.3),
+                0 0 0 20px rgba(255, 255, 255, 0.3), 0 0 0 30px rgba(255, 255, 255, 0);
+        }
+    }
+
+
+
+
+
+    /*---=====================================================
+   <!--Toptech Service Area Home two Css-->
+=========================================================---*/
+    .style-two.service-area {
+        background: url(assets/images/home-2/service-bg.png);
+        background-repeat: no-repeat;
+        background-size: cover;
+        background-position: center center;
+        padding: 120px 0 100px;
+    }
+
+
+
+    .cta {
+        background-image: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.8)), url(assets/images/home-2/hero-bg.png);
+        background-size: cover;
+    }
+
+    .footer {
+        background: rgb(232, 232, 232);
+        padding: 30px 10px 10px;
+        text-align: center;
+    }
+
+    .footer p {
+        color: black;
+        font-size: 14px;
+    }
+
+
+
+    /* Responsive Styles */
+    @media (max-width: 991px) {
+        .header-menu ul {
+            display: none;
+        }
+
+        .header-button.d-md-block {
+            display: none !important;
+        }
+
+        .hamburger-menu {
+            display: block;
+        }
+
+        .header-area.style-two {
+            padding: 15px 0;
+        }
+
+        .col-9 {
+            position: relative;
+        }
+
+        /* Adjust header for mobile */
+        .header-area {
+            margin-bottom: 0;
+        }
+
+        /* Fix for sticky header on mobile */
+        .sticky .hamburger-menu span,
+        .sticky .hamburger-menu span:before,
+        .sticky .hamburger-menu span:after {
+            background-color: #000048;
+        }
+
+        .style-two.sticky .hamburger-menu span,
+        .style-two.sticky .hamburger-menu span:before,
+        .style-two.sticky .hamburger-menu span:after {
+            background-color: #000048;
+        }
+    }
+
+    @media (min-width: 992px) {
+
+        .mobile-overlay,
+        .mobile-sidebar {
+            display: none !important;
+        }
+    }
+
+    @media screen and (max-width: 768px) {
+        .style-two.hero-area {
+            padding: 50px 0;
+        }
+
+        .hero_heading {
+            font-size: 45px;
+            line-height: 50px;
+        }
+
+        .style-two .hero-content h4 {
+            font-size: 15px;
+            line-height: 30px;
+        }
+
+        .style-two .hero-content p {
+            font-size: 16px;
+            width: 100%;
+        }
+
+        .button {
+            padding: 10px 20px 10px 20px;
+        }
+
+        .section_heading {
+            font-size: 40px;
+            line-height: 50px;
+        }
+    }
+
+
+    @media screen and (max-width: 375px) {
+        .style-two.hero-area {
+            padding: 30px 0;
+        }
+
+        .hero_heading {
+            font-size: 35px;
+            line-height: 40px;
+        }
+
+        .style-two .hero-content h4 {
+            font-size: 15px;
+            line-height: 20px;
+        }
+
+        .style-two .hero-content p {
+            font-size: 16px;
+            line-height: 20px;
+
+        }
+
+        .button {
+            padding: 7px 15px 7px 15px;
+        }
+
+        .section_heading {
+            font-size: 33px;
+            line-height: 40px;
+        }
+    }
+</style>
+
+<body>
+
+    <!--==================================================-->
+    <!-- Start Toptech Header Area Style One-->
+    <!--==================================================-->
+    <div class="d-none header-area style-two" id="sticky-header">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-3">
+                    <div class="header-logo">
+                        <a href="index.html"><img src="assets/images/home-1/logo.png" alt="logo"></a>
+                    </div>
+                </div>
+                <div class="col-9">
+                    <div class="header-menu d-flex align-items-center justify-content-end flex-row">
+                        <ul>
+                            <li><a href="#">Home</a>
+                            </li>
+                            <li><a href="#">About</a>
+                            </li>
+                            <li><a href="#">Service</a>
+                            </li>
+                            <li><a href="#">Pages</a>
+                            </li>
+                            <li><a href="contact.html">Contact</a></li>
+                        </ul>
+                        <a class="button d-none d-lg-block" href="tel:+923226612073">Call Now<i
+                                class="bi bi-arrow-right"></i></a>
+                        <!-- Hamburger Menu Button -->
+                        <button class="hamburger-menu" id="hamburgerMenu" aria-label="Toggle Menu">
+                            <span></span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!--==================================================-->
+    <!-- End Toptech Header Area Style One-->
+    <!--==================================================-->
+
+    <!-- Mobile Overlay -->
+    <div class="d-none mobile-overlay" id="mobileOverlay"></div>
+
+    <!-- Mobile Sidebar -->
+    <div class="d-none mobile-sidebar" id="mobileSidebar">
+        <div class="mobile-logo">
+            <a href="index.html"><img src="assets/images/home-1/logo.png" alt="logo"></a>
+        </div>
+        <button class="mobile-close-btn" id="mobileCloseBtn" aria-label="Close Menu">×</button>
+        <div class="mobile-menu">
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">About</a></li>
+                <li><a href="#">Service</a></li>
+                <li><a href="#">Pages</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <a class="button mt-4" href="#final_cta">Call Now<i class="ms-2 bi bi-arrow-right"></i></a>
+        </div>
+    </div>
+
+    <!--==================================================-->
+    <!-- Start Toptech Hero Area Style One-->
+    <!--==================================================-->
+    <div class="hero-area style-two">
+        <div class="container">
+            <div class="row align-items-center justify-start">
+                <div class="col-lg-8">
+                    <div class="hero-content">
+                        <h4> Focused, senior-level consulting for real-world MySQL workloads. </h4>
+                        <h1 class="hero_heading text-white"> MySQL Performance & Reliability Consulting for Production
+                            Systems</h1>
+                        <p>I help engineering teams diagnose, fix, and scale MySQL databases that are slow, unstable, or
+                            becoming a bottleneck in production.
+                        </p>
+                    </div>
+                    <a class="button mt-5" href="#final_cta">Book a Consultation Call<i
+                            class="bi bi-arrow-right"></i></a>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!--==================================================-->
+    <!-- End Toptech Hero Area Style One-->
+    <!--==================================================-->
+
+
+
+    <!--==================================================-->
+    <!-- Start Toptech About Area Style two-->
+    <!--==================================================-->
+    <div class="about-area style-two">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6 pe-5">
+                    <div class="about-left">
+                        <div class="about-thumb">
+                            <img src="assets/images/home-2/info.jpg" style="width: 100%;" alt="" />
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6 mt-4 mt-lg-0">
+                    <div class="about-right">
+                        <div class="section-title left style-two">
+                            <h4>IT Support For Business</h4>
+                            <h2 class="section_heading mb-3">Common MySQL Problems I Help Teams Resolve</h2>
+                            <p>If MySQL has become a bottleneck in your system, these issues are usually connected — and
+                                fixing them requires a holistic approach.</p>
+                            <p>If MySQL has become a bottleneck in your system, these issues are usually connected — and
+                                fixing them requires a holistic approach.</p>
+                            <p>If MySQL has become a bottleneck in your system, these issues are usually connected — and
+                                fixing them requires a holistic approach.</p>
+                            <h6>IT Support For Business</h6>
+                            <ul class="mt-2 mb-3 list-style-circle">
+                                <li>Slow queries causing page load delays</li>
+                                <li>High CPU or memory usage on database servers</li>
+                            </ul>
+                            <h6>IT Support For Business</h6>
+                            <ul class="mt-2 mb-3 list-style-circle">
+                                <li>Slow queries causing page load delays</li>
+                                <li>High CPU or memory usage on database servers</li>
+                                <li>High CPU or memory usage on database servers</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!--==================================================-->
+    <!-- End Toptech About Area Style One-->
+    <!--==================================================-->
+
+
+
+
+    <!--==================================================-->
+    <!-- Start Toptech Feature Area Style Two-->
+    <!--==================================================-->
+    <div class="feature-area style-two pt-5">
+        <div class="container">
+            <div class="row col-12 text-center mb-5">
+                <h4>IT Support For Business</h4>
+                <h1 class="section_heading mt-2">Common MySQL Problems </h1>
+            </div>
+            <div class="row">
+                <div class="col-lg-3 col-md-6">
+                    <div class="single-feature-box">
+                        <div class="feature-icon">
+                            <img src="assets/images/home-2/feature-icon1.png" alt="">
+                        </div>
+                        <div class="feature-content">
+                            <h4>18+ Year Experience</h4>
+                            <p>Monotonically synergize grants to business visualize strategic infomediaries</p>
+                            <a href="service.html">Read More</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <div class="single-feature-box">
+                        <div class="feature-icon">
+                            <img src="assets/images/home-2/feature-icon2.png" alt="">
+                        </div>
+                        <div class="feature-content">
+                            <h4>Dedicated Members</h4>
+                            <p>Monotonically synergize grants to business visualize strategic infomediaries</p>
+                            <a href="service.html">Read More</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <div class="single-feature-box">
+                        <div class="feature-icon">
+                            <img src="assets/images/home-2/feature-icon3.png" alt="">
+                        </div>
+                        <div class="feature-content">
+                            <h4>Valuable Supports</h4>
+                            <p>Monotonically synergize grants to business visualize strategic infomediaries</p>
+                            <a href="service.html">Read More</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <div class="single-feature-box">
+                        <div class="feature-icon">
+                            <img src="assets/images/home-2/feature-icon3.png" alt="">
+                        </div>
+                        <div class="feature-content">
+                            <h4>Valuable Supports</h4>
+                            <p>Monotonically synergize grants to business visualize strategic infomediaries</p>
+                            <a href="service.html">Read More</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!--==================================================-->
+    <!-- End Toptech Feature Area Style Two-->
+    <!--==================================================-->
+
+
+
+
+    <!--==================================================-->
+    <!-- Start Toptech About Area Style two-->
+    <!--==================================================-->
+    <div class="about-area style-two">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6 pe-0 pe-lg-5">
+                    <div class="about-left">
+                        <div class="about-thumb">
+                            <img src="assets/images/home-2/database center.jpg" style="width: 100%;" alt="">
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6 mt-4 mt-lg-0">
+                    <div class="about-right">
+                        <div class="section-title left style-two">
+                            <h4>IT Support For Business</h4>
+                            <h2 class="section_heading mb-3">Common MySQL Problems I Help Teams Resolve</h2>
+                            <ul class="mt-2 mb-3 list-style-circle">
+                                <li>Slow queries causing page load delays</li>
+                                <li>High CPU or memory usage on database servers</li>
+                                <li>High CPU or memory usage on database servers</li>
+                                <li>High CPU or memory usage on database servers</li>
+                                <li>High CPU or memory usage on database servers</li>
+                                <li>High CPU or memory usage on database servers</li>
+                                <li>High CPU or memory usage on database servers</li>
+                            </ul>
+                            <a class="button mt-3" href="#final_cta">Book a Consultation Call<i
+                                    class="bi bi-arrow-right"></i></a>
+                            <!-- <p class="mt-4">If MySQL has become a bottleneck in your system, these issues are usually connected — and fixing them requires a holistic approach.</p> -->
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!--==================================================-->
+    <!-- End Toptech About Area Style One-->
+    <!--==================================================-->
+
+
+
+
+
+    <!--==================================================-->
+    <!-- Start Toptech Service Area Style Two-->
+    <!--==================================================-->
+    <div class="service-area py-5 style-two">
+        <div class="container">
+            <div class="row align-items-center">
+
+                <div class="col-lg-6 mt-4 mt-lg-0">
+                    <div class="about-right">
+                        <div class="section-title left style-two">
+                            <h4 class="text-white">IT Support For Business</h4>
+                            <h2 class="section_heading text-white mb-3">Common MySQL Problems I Help Teams Resolve</h2>
+                            <ul class="mt-2 mb-3 list-style-circle">
+                                <li class="text-white">Slow queries causing page load delays</li>
+                                <li class="text-white">High CPU or memory usage on database servers</li>
+                                <li class="text-white">High CPU or memory usage on database servers</li>
+                                <li class="text-white">High CPU or memory usage on database servers</li>
+                                <li class="text-white">High CPU or memory usage on database servers</li>
+                                <li class="text-white">High CPU or memory usage on database servers</li>
+                                <li class="text-white">High CPU or memory usage on database servers</li>
+                            </ul>
+                            <p class="text-white mt-5">If MySQL has become a bottleneck in your system, these issues are
+                                usually connected — and
+                                fixing them requires a holistic approach.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-6 ps-lg-5 ps-0">
+                    <div class="about-left">
+                        <div class="about-thumb">
+                            <img src="assets/images/home-2/db-server.webp" style="width: 100%;" alt="">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!--==================================================-->
+    <!-- End Toptech Service Area Style Two-->
+    <!--==================================================-->
+
+
+
+
+
+    <!--==================================================-->
+    <!-- Start Toptech About Area Style two-->
+    <!--==================================================-->
+    <div class="about-area style-two">
+        <div class="container">
+            <div class="row align-items-center">
+                 <div class="col-lg-6 mt-5 mt-lg-0 pe-0 pe-lg-5">
+                    <div class="about-left">
+                        <div class="about-thumb">
+                            <img src="assets/images/home-2/about-thumb.jpg" style="width: 100%;" alt="">
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6 mt-4 mt-lg-0">
+                    <div class="about-right">
+                        <div class="section-title left style-two">
+                            <h4>IT Support For Business</h4>
+                            <h2 class="section_heading mb-3">Common MySQL Problems I Help Teams Resolve</h2>
+                            <ul class="mt-2 mb-3 list-style-circle">
+                                <li>Slow queries causing page load delays</li>
+                                <li>High CPU or memory usage on database servers</li>
+                                <li>High CPU or memory usage on database servers</li>
+                                <li>High CPU or memory usage on database servers</li>
+                                <li>High CPU or memory usage on database servers</li>
+                                <li>High CPU or memory usage on database servers</li>
+                                <li>High CPU or memory usage on database servers</li>
+                            </ul>
+                            <a class="button mt-3" href="#final_cta">Book a Consultation Call<i
+                                    class="bi bi-arrow-right"></i></a>
+                            <!-- <p class="mt-4">If MySQL has become a bottleneck in your system, these issues are usually connected — and fixing them requires a holistic approach.</p> -->
+
+                        </div>
+                    </div>
+                </div>
+               
+            </div>
+        </div>
+    </div>
+    <!--==================================================-->
+    <!-- End Toptech About Area Style One-->
+    <!--==================================================-->
+
+
+
+    <div class="cta pt-5 pb-3">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 text-center mb-5">
+                    <h4 class="text-white">IT Support For Business</h4>
+                    <h1 class="section_heading text-white mt-2">Common MySQL Problems </h1>
+                    <p class="text-white my-3" style="max-width: 70%; margin: auto">If MySQL has become a bottleneck in
+                        your system, these issues are usually connected — and fixing them requires a holistic approach.
+                    </p>
+
+                    <a id="final_cta" class="button mt-3" href="tel:+923226612073">Book a Consultation Call<i
+                            class="ms-2 bi bi-arrow-right"></i></a>
+
+                    <p class="text-white my-3" style="font-size: 10px; max-width: 400px; line-height: 10px; margin: auto">If MySQL has become a bottleneck in
+                        your system, these issues are usually connected — and fixing them requires a holistic approach.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <div class="footer">
+        <p>All Copyrights &copy; reserved. Powered by <a
+                href="mysqlperformanceexpert.com">MySQLPerformanceExpert.com</a>
+        </p>
+    </div>
+
+
+    <script>
+        // Mobile Menu Functionality
+        document.addEventListener('DOMContentLoaded', function () {
+            // Get DOM elements
+            const hamburgerMenu = document.getElementById('hamburgerMenu');
+            const mobileOverlay = document.getElementById('mobileOverlay');
+            const mobileSidebar = document.getElementById('mobileSidebar');
+            const mobileCloseBtn = document.getElementById('mobileCloseBtn');
+
+            // Function to open mobile menu
+            function openMobileMenu() {
+                hamburgerMenu.classList.add('open');
+                mobileOverlay.classList.add('active');
+                mobileSidebar.classList.add('open');
+                document.body.style.overflow = 'hidden'; // Prevent scrolling
+            }
+
+            // Function to close mobile menu
+            function closeMobileMenu() {
+                hamburgerMenu.classList.remove('open');
+                mobileOverlay.classList.remove('active');
+                mobileSidebar.classList.remove('open');
+                document.body.style.overflow = ''; // Restore scrolling
+            }
+
+            // Event listeners for opening menu
+            hamburgerMenu.addEventListener('click', openMobileMenu);
+
+            // Event listeners for closing menu
+            mobileOverlay.addEventListener('click', closeMobileMenu);
+            mobileCloseBtn.addEventListener('click', closeMobileMenu);
+
+            // Close menu when clicking on a menu link
+            const mobileMenuLinks = document.querySelectorAll('.mobile-menu a');
+            mobileMenuLinks.forEach(link => {
+                link.addEventListener('click', closeMobileMenu);
+            });
+
+            // Close menu on window resize if switching to desktop
+            window.addEventListener('resize', function () {
+                if (window.innerWidth >= 992) {
+                    closeMobileMenu();
+                }
+            });
+
+            // Close menu with Escape key
+            document.addEventListener('keydown', function (e) {
+                if (e.key === 'Escape') {
+                    closeMobileMenu();
+                }
+            });
+        });
+    </script>
+
+</body>
+
+</html>
